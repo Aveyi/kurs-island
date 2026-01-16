@@ -1,0 +1,3 @@
+/Users/yaroslav/prac/sem5/geom/kurs/build/CMakeFiles/Island.dir
+/Users/yaroslav/prac/sem5/geom/kurs/build/CMakeFiles/edit_cache.dir
+/Users/yaroslav/prac/sem5/geom/kurs/build/CMakeFiles/rebuild_cache.dir

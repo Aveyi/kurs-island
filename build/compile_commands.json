@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/yaroslav/prac/sem5/geom/kurs/build",
+  "command": "/usr/bin/clang++ -DMODEL_DIR=\\\"/Users/yaroslav/prac/sem5/geom/kurs/models\\\" -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -isystem /opt/homebrew/include -g -std=gnu++17 -arch arm64 -F/Library/Developer/CommandLineTools/SDKs/MacOSX26.sdk/System/Library/Frameworks  -o CMakeFiles/Island.dir/main.cpp.o -c /Users/yaroslav/prac/sem5/geom/kurs/main.cpp",
+  "file": "/Users/yaroslav/prac/sem5/geom/kurs/main.cpp",
+  "output": "CMakeFiles/Island.dir/main.cpp.o"
+}
+]
